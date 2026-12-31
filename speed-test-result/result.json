@@ -1,0 +1,1914 @@
+{
+ "version": "blood-browser 0.1.14",
+ "cpus": 4,
+ "sites": 80,
+ "robots_no": [],
+ "rounds": [
+  {
+   "round": 1,
+   "tool": "ours",
+   "seconds": 41.0,
+   "opened": 59,
+   "error": ""
+  },
+  {
+   "round": 1,
+   "tool": "blood",
+   "seconds": 59.4,
+   "opened": 0,
+   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+  },
+  {
+   "round": 1,
+   "tool": "chrome",
+   "seconds": 77.5,
+   "opened": 45,
+   "error": ""
+  },
+  {
+   "round": 2,
+   "tool": "blood",
+   "seconds": 65.0,
+   "opened": 0,
+   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+  },
+  {
+   "round": 2,
+   "tool": "chrome",
+   "seconds": 75.5,
+   "opened": 45,
+   "error": ""
+  },
+  {
+   "round": 2,
+   "tool": "ours",
+   "seconds": 33.0,
+   "opened": 58,
+   "error": ""
+  },
+  {
+   "round": 3,
+   "tool": "chrome",
+   "seconds": 75.0,
+   "opened": 45,
+   "error": ""
+  },
+  {
+   "round": 3,
+   "tool": "ours",
+   "seconds": 34.9,
+   "opened": 58,
+   "error": ""
+  },
+  {
+   "round": 3,
+   "tool": "blood",
+   "seconds": 74.4,
+   "opened": 0,
+   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+  }
+ ],
+ "note": {},
+ "site": {
+  "https://www.pulseelectronics.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 33,
+    "status": 200,
+    "err": "",
+    "cover": 0.027
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2669,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.inspiresleep.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8641,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 6218,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.axcelis.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 5776,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1946,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://foxcorporation.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 1911,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1686,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.precast.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2556,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2277,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://plaid.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3509,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3317,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.conventusortho.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2666,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2037,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.stei.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 403,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 260,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://stewards.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 4521,
+    "status": 200,
+    "err": "",
+    "cover": 0.897
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 4805,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.axaltacs.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2111,
+    "status": 200,
+    "err": "",
+    "cover": 0.693
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3286,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.suptech.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 225,
+    "status": 200,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.willscotmobilemini.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3422,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 204,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.cohesity.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 9637,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 198,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.ingersollrand.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 429,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 133,
+    "status": 429,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://bellx.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3071,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3006,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.aurishealth.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 403,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 266,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.seacorholdings.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2346,
+    "status": 200,
+    "err": "",
+    "cover": 0.976
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 4458,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://content.superpedestrian.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "the name does not exist",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://content.superpedestrian.com/",
+    "cover": null
+   }
+  },
+  "https://www.futuholdings.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 463,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 183,
+    "status": 200,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.cgagri.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "SSLCertVerificationError",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.cgagri.com/",
+    "cover": null
+   }
+  },
+  "https://www.hess.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 1123,
+    "status": 200,
+    "err": "",
+    "cover": 0.914
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 351,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://turbonomic.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8409,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.inner_text: Timeout 5000ms exceeded.",
+    "cover": null
+   }
+  },
+  "https://www.gopuff.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 403,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 262,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.apachecorp.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "SSLCertVerificationError",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.apachecorp.com/",
+    "cover": null
+   }
+  },
+  "https://www.atlasamerica.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 403,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 267,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.chia.net/": {
+   "ours": {
+    "ok": 3,
+    "chars": 1959,
+    "status": 200,
+    "err": "",
+    "cover": 0.663
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1523,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.tricida.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 200,
+    "err": "",
+    "cover": 0.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 481,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.ferro.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 11765,
+    "status": 200,
+    "err": "",
+    "cover": 0.872
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3215,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.zillow.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 7019,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 106,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.odfl.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8542,
+    "status": 200,
+    "err": "",
+    "cover": 0.898
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 4520,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.supervalu.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 10133,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 200,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://spire.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8481,
+    "status": 200,
+    "err": "",
+    "cover": 0.897
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 5419,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.pizzainn.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 511,
+    "status": 200,
+    "err": "",
+    "cover": 0.738
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 715,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.allegromicro.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 7541,
+    "status": 200,
+    "err": "",
+    "cover": 0.72
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 4067,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.yourbrandlive.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2357,
+    "status": 200,
+    "err": "",
+    "cover": 0.96
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1359,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.micros.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 9273,
+    "status": 200,
+    "err": "",
+    "cover": 0.993
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 9066,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.wildtangent.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 11169,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 201,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.ingenico.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8248,
+    "status": 200,
+    "err": "",
+    "cover": 0.882
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3717,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.alx-inc.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2545,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 197,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.danaos.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3529,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 262,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.rbmc.org/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "the name does not exist",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.rbmc.org/",
+    "cover": null
+   }
+  },
+  "https://careidresearch.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2775,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2638,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.grh.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 7664,
+    "status": 200,
+    "err": "",
+    "cover": 0.98
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 6436,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://jllipt.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 15561,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 192,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.memorialregional.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3721,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3250,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://brookeglenhospital.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 11508,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 7962,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.islandhospital.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 10347,
+    "status": 200,
+    "err": "",
+    "cover": 0.928
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 6002,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.coopergreen.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2187,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1829,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.firmaclinicalresearch.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 5686,
+    "status": 200,
+    "err": "",
+    "cover": 0.945
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 4455,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.crystalclinic.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8189,
+    "status": 200,
+    "err": "",
+    "cover": 0.956
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 6434,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.laketaylor.org/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "RemoteDisconnected",
+    "cover": 0.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1156,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.neuropsychiatrichospitals.net/": {
+   "ours": {
+    "ok": 3,
+    "chars": 1609,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1554,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.fatimahospital.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 6658,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 267,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.sthealth.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "TimeoutError",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: Timeout 30000ms exceeded.",
+    "cover": null
+   }
+  },
+  "https://www.riverparkhospital.net/": {
+   "ours": {
+    "ok": 3,
+    "chars": 6463,
+    "status": 200,
+    "err": "",
+    "cover": 0.991
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3494,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.ahn.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 72214,
+    "status": 200,
+    "err": "",
+    "cover": 0.931
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 6383,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.stjohnshealth.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 6322,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 125,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.midhudsonregional.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 2519,
+    "status": 200,
+    "err": "",
+    "cover": 0.234
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 8213,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://urgentvet.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 6740,
+    "status": 200,
+    "err": "",
+    "cover": 0.989
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 9078,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://bascompalmer.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 7920,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 225,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.baptisthospital.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "TimeoutError",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: Timeout 30000ms exceeded.",
+    "cover": null
+   }
+  },
+  "https://fad.southpointehospital.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 4241,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3436,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.valleyhealth.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 4413,
+    "status": 200,
+    "err": "",
+    "cover": 0.955
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 5396,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.mercyhs.org/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 404,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 194,
+    "status": 404,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.mmch.org/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "the name does not exist",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.mmch.org/",
+    "cover": null
+   }
+  },
+  "https://www.campbellclinic.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3078,
+    "status": 200,
+    "err": "",
+    "cover": 0.886
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2983,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.stmarycorwin.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 27915,
+    "status": 200,
+    "err": "",
+    "cover": 0.88
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 17935,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.porterhealth.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 8069,
+    "status": 200,
+    "err": "",
+    "cover": 0.905
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 5190,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.hollywoodpresbyterian.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 3004,
+    "status": 200,
+    "err": "",
+    "cover": 0.837
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 2296,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.unchealthblueridge.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 4543,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 208,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.stmarysmadison.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "RemoteDisconnected",
+    "cover": 0.0
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 1465,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.highlandshospital.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 5471,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 268,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://stvincent.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 1819,
+    "status": 200,
+    "err": "",
+    "cover": 0.529
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 3975,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.carboncountyhealth.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "the name does not exist",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.carboncountyhealth.com/",
+    "cover": null
+   }
+  },
+  "https://www.midcoasthealth.com/": {
+   "ours": {
+    "ok": 1,
+    "chars": 20110,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 513,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.jfkmc.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 142,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 94,
+    "status": 200,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.sjmed.com/": {
+   "ours": {
+    "ok": 3,
+    "chars": 5613,
+    "status": 200,
+    "err": "",
+    "cover": 0.894
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": 0.0
+   },
+   "chrome": {
+    "ok": 3,
+    "chars": 8211,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
+   }
+  },
+  "https://www.thehearthospitalbaylor.com/": {
+   "ours": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "name lookup failed",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.thehearthospitalbaylor.com/",
+    "cover": null
+   }
+  },
+  "https://www.concordhospital.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 10619,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 205,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  },
+  "https://www.bamc.org/": {
+   "ours": {
+    "ok": 3,
+    "chars": 6628,
+    "status": 200,
+    "err": "",
+    "cover": null
+   },
+   "blood": {
+    "ok": 0,
+    "chars": 0,
+    "status": 0,
+    "err": "missing",
+    "cover": null
+   },
+   "chrome": {
+    "ok": 0,
+    "chars": 89,
+    "status": 403,
+    "err": "",
+    "cover": null
+   }
+  }
+ }
+}
