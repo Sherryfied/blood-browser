@@ -7,68 +7,141 @@
   {
    "round": 1,
    "tool": "ours",
-   "seconds": 41.0,
+   "seconds": 75.8,
    "opened": 59,
    "error": ""
   },
   {
    "round": 1,
    "tool": "blood",
-   "seconds": 59.4,
-   "opened": 0,
-   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+   "seconds": 90.6,
+   "opened": 60,
+   "error": ""
   },
   {
    "round": 1,
    "tool": "chrome",
-   "seconds": 77.5,
-   "opened": 45,
+   "seconds": 92.0,
+   "opened": 46,
    "error": ""
   },
   {
    "round": 2,
    "tool": "blood",
    "seconds": 65.0,
-   "opened": 0,
-   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+   "opened": 62,
+   "error": ""
   },
   {
    "round": 2,
    "tool": "chrome",
-   "seconds": 75.5,
+   "seconds": 83.9,
    "opened": 45,
    "error": ""
   },
   {
    "round": 2,
    "tool": "ours",
-   "seconds": 33.0,
-   "opened": 58,
+   "seconds": 74.3,
+   "opened": 59,
    "error": ""
   },
   {
    "round": 3,
    "tool": "chrome",
-   "seconds": 75.0,
-   "opened": 45,
+   "seconds": 83.5,
+   "opened": 46,
    "error": ""
   },
   {
    "round": 3,
    "tool": "ours",
-   "seconds": 34.9,
+   "seconds": 75.6,
    "opened": 58,
    "error": ""
   },
   {
    "round": 3,
    "tool": "blood",
-   "seconds": 74.4,
-   "opened": 0,
-   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 343 (char 342)"
+   "seconds": 57.3,
+   "opened": 58,
+   "error": ""
   }
  ],
- "note": {},
+ "note": {
+  "blood_exit": [
+   5,
+   5,
+   5
+  ],
+  "blood_lines": 80,
+  "blood_stderr": "blood-browser: page 8: connect_failed: could not connect to www.atom.com:443: Network is unreachable\nblood-browser: page 18: dns_failed: no address found for content.superpedestrian.com\nblood-browser: page 20: tls_failed: The certificate is for *.isitestar.cn, isitestar.cn, not for www.cgagri.com.\nblood-browser: page 24: tls_failed: The certificate is for *.wpengine.com, wpengine.com, not for www.apachecorp.com.\nblood-browser: page 41: dns_failed: no address found for www.rbmc.org\nblood-browser: page 54: timeout: connecting to www.sthealth.com took too long\nblood-browser: page 60: connect_failed: could not connect to umiamihealth.org:443: Network is unreachable\nblood-browser: page 61: timeout: connecting to www.baptisthospital.com took too long\nblood-browser: page 65: dns_failed: no address found for www.mmch.org\nblood-browser: page 74: dns_failed: no address found for www.carboncountyhealth.com\nblood-browser: page 78: dns_failed: no address found for www.thehearthospitalbaylor.com\nblood-browser: page 80: connect_failed: could not connect to www.aurorahealthcare.org:443: Network is unreachable\n",
+  "blood_shape": [
+   {
+    "url": [
+     "str",
+     "https://yageogroup.com/"
+    ],
+    "status": [
+     "int",
+     "200"
+    ],
+    "title": [
+     "str",
+     "YAGEO Group \u2013 Built into Tomorrow"
+    ],
+    "content_type": [
+     "str",
+     "text/plain; charset=utf-8"
+    ],
+    "content": [
+     "str",
+     "Products\nApplications\nSales & Resources\nAbout\nEnglish\nBuilt into\nTomorrow\n\nTrust"
+    ],
+    "notes": [
+     "list",
+     "['page did not settle', 'returned with 1 request pending']"
+    ],
+    "request_id": [
+     "str",
+     "1"
+    ]
+   },
+   {
+    "url": [
+     "str",
+     "https://www.inspiresleep.com/en-us/"
+    ],
+    "status": [
+     "int",
+     "200"
+    ],
+    "title": [
+     "str",
+     "Sleep Apnea Treatment | Inspire\u00ae therapy"
+    ],
+    "content_type": [
+     "str",
+     "text/plain; charset=utf-8"
+    ],
+    "content": [
+     "str",
+     "This website utilizes technologies such as cookies to enable essential site func"
+    ],
+    "notes": [
+     "list",
+     "['Exception while reporting an error', \"TypeError: Cannot read properties of und"
+    ],
+    "request_id": [
+     "str",
+     "2"
+    ]
+   },
+   "{'error': {'code': 'connect_failed', 'message': 'could not connect to www.atom.com:443: Network is unreachable'}, 'request_id': '8'}",
+   "{'error': {'code': 'dns_failed', 'message': 'no address found for content.superpedestrian.com'}, 'request_id': '18'}",
+   "{'error': {'code': 'tls_failed', 'message': 'The certificate is for *.isitestar.cn, isitestar.cn, not for www.cgagri.com.'}, 'request_id': '20'}"
+  ]
+ },
  "site": {
   "https://www.pulseelectronics.com/": {
    "ours": {
@@ -79,11 +152,11 @@
     "cover": 0.027
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2664,
+    "status": 200,
+    "err": "",
+    "cover": 0.995
    },
    "chrome": {
     "ok": 3,
@@ -102,11 +175,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 6426,
+    "status": 200,
+    "err": "",
+    "cover": 0.985
    },
    "chrome": {
     "ok": 3,
@@ -125,11 +198,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2301,
+    "status": 200,
+    "err": "",
+    "cover": 0.971
    },
    "chrome": {
     "ok": 3,
@@ -148,11 +221,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1626,
+    "status": 200,
+    "err": "",
+    "cover": 0.981
    },
    "chrome": {
     "ok": 3,
@@ -171,11 +244,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2249,
+    "status": 200,
+    "err": "",
+    "cover": 0.987
    },
    "chrome": {
     "ok": 3,
@@ -194,11 +267,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 1,
+    "chars": 3234,
+    "status": 200,
+    "err": "",
+    "cover": 0.59
    },
    "chrome": {
     "ok": 3,
@@ -217,11 +290,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2017,
+    "status": 200,
+    "err": "",
+    "cover": 0.983
    },
    "chrome": {
     "ok": 3,
@@ -240,10 +313,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 2,
+    "chars": 952,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -263,11 +336,11 @@
     "cover": 0.897
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 2,
+    "chars": 4804,
+    "status": 200,
+    "err": "",
+    "cover": 0.996
    },
    "chrome": {
     "ok": 3,
@@ -286,11 +359,11 @@
     "cover": 0.693
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3286,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -309,10 +382,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 714,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -332,10 +405,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 2379,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -355,10 +428,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 2233,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -379,9 +452,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 123,
+    "status": 429,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -401,11 +474,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2990,
+    "status": 200,
+    "err": "",
+    "cover": 0.988
    },
    "chrome": {
     "ok": 3,
@@ -424,10 +497,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 8142,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -447,11 +520,11 @@
     "cover": 0.976
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 4448,
+    "status": 200,
+    "err": "",
+    "cover": 0.992
    },
    "chrome": {
     "ok": 3,
@@ -471,9 +544,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'dns_failed', 'message': 'no address found for content.superpedestrian.com'}",
     "cover": null
    },
    "chrome": {
@@ -493,10 +566,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 234,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -517,9 +590,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'tls_failed', 'message': 'The certificate is for *.isitestar.cn, isitestar.cn, not for www.cgagri.com.'}",
     "cover": null
    },
    "chrome": {
@@ -539,11 +612,11 @@
     "cover": 0.914
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 2,
+    "chars": 351,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -559,21 +632,21 @@
     "chars": 8409,
     "status": 200,
     "err": "",
-    "cover": null
+    "cover": 0.873
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": null
+    "ok": 2,
+    "chars": 5216,
+    "status": 200,
+    "err": "",
+    "cover": 0.819
    },
    "chrome": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "Page.inner_text: Timeout 5000ms exceeded.",
-    "cover": null
+    "ok": 2,
+    "chars": 6370,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    }
   },
   "https://www.gopuff.com/": {
@@ -585,10 +658,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 7664,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -609,9 +682,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'tls_failed', 'message': 'The certificate is for *.wpengine.com, wpengine.com, not for www.apachecorp.com.'}",
     "cover": null
    },
    "chrome": {
@@ -632,9 +705,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 266,
+    "status": 403,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -654,11 +727,11 @@
     "cover": 0.663
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1398,
+    "status": 200,
+    "err": "",
+    "cover": 0.976
    },
    "chrome": {
     "ok": 3,
@@ -677,11 +750,11 @@
     "cover": 0.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 480,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -700,11 +773,11 @@
     "cover": 0.872
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3116,
+    "status": 200,
+    "err": "",
+    "cover": 0.957
    },
    "chrome": {
     "ok": 3,
@@ -723,10 +796,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 2569,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -743,18 +816,18 @@
     "chars": 8542,
     "status": 200,
     "err": "",
-    "cover": 0.898
+    "cover": 0.996
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 4005,
+    "status": 200,
+    "err": "",
+    "cover": 0.885
    },
    "chrome": {
     "ok": 3,
-    "chars": 4520,
+    "chars": 3980,
     "status": 200,
     "err": "",
     "cover": 1.0
@@ -769,10 +842,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 2,
+    "chars": 7108,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -792,11 +865,11 @@
     "cover": 0.897
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 8494,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -815,11 +888,11 @@
     "cover": 0.738
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 716,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -838,11 +911,11 @@
     "cover": 0.72
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 4064,
+    "status": 200,
+    "err": "",
+    "cover": 0.997
    },
    "chrome": {
     "ok": 3,
@@ -861,11 +934,11 @@
     "cover": 0.96
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1316,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -884,11 +957,11 @@
     "cover": 0.993
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 9125,
+    "status": 200,
+    "err": "",
+    "cover": 0.993
    },
    "chrome": {
     "ok": 3,
@@ -907,10 +980,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 4862,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -930,11 +1003,11 @@
     "cover": 0.882
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3604,
+    "status": 200,
+    "err": "",
+    "cover": 0.954
    },
    "chrome": {
     "ok": 3,
@@ -953,10 +1026,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 2,
+    "chars": 2810,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -976,10 +1049,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 1,
+    "chars": 3454,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1000,9 +1073,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'dns_failed', 'message': 'no address found for www.rbmc.org'}",
     "cover": null
    },
    "chrome": {
@@ -1022,11 +1095,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2633,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1045,11 +1118,11 @@
     "cover": 0.98
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 6157,
+    "status": 200,
+    "err": "",
+    "cover": 0.963
    },
    "chrome": {
     "ok": 3,
@@ -1068,10 +1141,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 13380,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1091,11 +1164,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3240,
+    "status": 200,
+    "err": "",
+    "cover": 0.995
    },
    "chrome": {
     "ok": 3,
@@ -1114,11 +1187,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 7930,
+    "status": 200,
+    "err": "",
+    "cover": 0.995
    },
    "chrome": {
     "ok": 3,
@@ -1131,21 +1204,21 @@
   "https://www.islandhospital.org/": {
    "ours": {
     "ok": 3,
-    "chars": 10347,
+    "chars": 10320,
     "status": 200,
     "err": "",
-    "cover": 0.928
+    "cover": 0.927
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 5967,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
-    "chars": 6002,
+    "chars": 5975,
     "status": 200,
     "err": "",
     "cover": 1.0
@@ -1160,11 +1233,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1810,
+    "status": 200,
+    "err": "",
+    "cover": 0.98
    },
    "chrome": {
     "ok": 3,
@@ -1183,11 +1256,11 @@
     "cover": 0.945
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 4361,
+    "status": 200,
+    "err": "",
+    "cover": 0.996
    },
    "chrome": {
     "ok": 3,
@@ -1206,11 +1279,11 @@
     "cover": 0.956
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 6167,
+    "status": 200,
+    "err": "",
+    "cover": 0.984
    },
    "chrome": {
     "ok": 3,
@@ -1229,11 +1302,11 @@
     "cover": 0.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1136,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1252,11 +1325,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1674,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1276,9 +1349,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 266,
+    "status": 403,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1299,9 +1372,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'timeout', 'message': 'connecting to www.sthealth.com took too long'}",
     "cover": null
    },
    "chrome": {
@@ -1321,11 +1394,11 @@
     "cover": 0.991
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 4239,
+    "status": 200,
+    "err": "",
+    "cover": 0.991
    },
    "chrome": {
     "ok": 3,
@@ -1338,21 +1411,21 @@
   "https://www.ahn.org/": {
    "ours": {
     "ok": 3,
-    "chars": 72214,
+    "chars": 72232,
     "status": 200,
     "err": "",
-    "cover": 0.931
+    "cover": 0.909
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 6218,
+    "status": 200,
+    "err": "",
+    "cover": 0.997
    },
    "chrome": {
     "ok": 3,
-    "chars": 6383,
+    "chars": 6544,
     "status": 200,
     "err": "",
     "cover": 1.0
@@ -1367,10 +1440,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 5919,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1390,11 +1463,11 @@
     "cover": 0.234
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1041,
+    "status": 200,
+    "err": "",
+    "cover": 0.175
    },
    "chrome": {
     "ok": 3,
@@ -1413,11 +1486,11 @@
     "cover": 0.989
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 9045,
+    "status": 200,
+    "err": "",
+    "cover": 0.992
    },
    "chrome": {
     "ok": 3,
@@ -1436,10 +1509,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 2,
+    "chars": 4455,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1460,9 +1533,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'timeout', 'message': 'connecting to www.baptisthospital.com took too long'}",
     "cover": null
    },
    "chrome": {
@@ -1482,11 +1555,11 @@
     "cover": 1.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3359,
+    "status": 200,
+    "err": "",
+    "cover": 0.971
    },
    "chrome": {
     "ok": 3,
@@ -1505,11 +1578,11 @@
     "cover": 0.955
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 5115,
+    "status": 200,
+    "err": "",
+    "cover": 0.925
    },
    "chrome": {
     "ok": 3,
@@ -1529,9 +1602,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 194,
+    "status": 404,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1552,9 +1625,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'dns_failed', 'message': 'no address found for www.mmch.org'}",
     "cover": null
    },
    "chrome": {
@@ -1574,11 +1647,11 @@
     "cover": 0.886
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 2969,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1597,11 +1670,11 @@
     "cover": 0.88
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 17238,
+    "status": 200,
+    "err": "",
+    "cover": 0.929
    },
    "chrome": {
     "ok": 3,
@@ -1614,21 +1687,21 @@
   "https://www.porterhealth.org/": {
    "ours": {
     "ok": 3,
-    "chars": 8069,
+    "chars": 8072,
     "status": 200,
     "err": "",
     "cover": 0.905
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 5186,
+    "status": 200,
+    "err": "",
+    "cover": 0.996
    },
    "chrome": {
     "ok": 3,
-    "chars": 5190,
+    "chars": 5191,
     "status": 200,
     "err": "",
     "cover": 1.0
@@ -1643,11 +1716,11 @@
     "cover": 0.837
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1875,
+    "status": 200,
+    "err": "",
+    "cover": 0.813
    },
    "chrome": {
     "ok": 3,
@@ -1667,9 +1740,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 208,
+    "status": 403,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1689,11 +1762,11 @@
     "cover": 0.0
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 1453,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1712,10 +1785,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 2364,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1735,11 +1808,11 @@
     "cover": 0.529
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 3970,
+    "status": 200,
+    "err": "",
+    "cover": 1.0
    },
    "chrome": {
     "ok": 3,
@@ -1759,9 +1832,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'dns_failed', 'message': 'no address found for www.carboncountyhealth.com'}",
     "cover": null
    },
    "chrome": {
@@ -1774,17 +1847,17 @@
   },
   "https://www.midcoasthealth.com/": {
    "ours": {
-    "ok": 1,
+    "ok": 2,
     "chars": 20110,
     "status": 200,
     "err": "",
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 2,
+    "chars": 9316,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1805,9 +1878,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 94,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1827,11 +1900,11 @@
     "cover": 0.894
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
-    "cover": 0.0
+    "ok": 3,
+    "chars": 7847,
+    "status": 200,
+    "err": "",
+    "cover": 0.96
    },
    "chrome": {
     "ok": 3,
@@ -1851,16 +1924,16 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'dns_failed', 'message': 'no address found for www.thehearthospitalbaylor.com'}",
     "cover": null
    },
    "chrome": {
     "ok": 0,
     "chars": 0,
     "status": 0,
-    "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.thehearthospitalbaylor.com/",
+    "err": "Page.goto: Timeout 30000ms exceeded.",
     "cover": null
    }
   },
@@ -1873,10 +1946,10 @@
     "cover": null
    },
    "blood": {
-    "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "ok": 3,
+    "chars": 10057,
+    "status": 200,
+    "err": "",
     "cover": null
    },
    "chrome": {
@@ -1897,9 +1970,9 @@
    },
    "blood": {
     "ok": 0,
-    "chars": 0,
-    "status": 0,
-    "err": "missing",
+    "chars": 2,
+    "status": null,
+    "err": "{'code': 'connect_failed', 'message': 'could not connect to www.aurorahealthcare.org:443: Network is unreachable'}",
     "cover": null
    },
    "chrome": {
