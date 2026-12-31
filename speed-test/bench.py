@@ -24,16 +24,27 @@ def ours(S):
     with cf.ThreadPoolExecutor(J) as ex: return dict(ex.map(one, S))
 
 
+def parse(out):
+    """one JSON object per line; only a real newline ends a line, because page text may hold other line-break characters"""
+    L = []
+    for x in out.split("\n"):
+        if not x.startswith("{"): continue
+        try: L.append(json.loads(x))
+        except ValueError: NOTE["blood_bad_lines"] = NOTE.get("blood_bad_lines", 0) + 1
+    return L
+
+
 def blood(S):
     open("run.txt", "w").write("\n".join(S) + "\n")
     p = subprocess.run(["blood-browser", "text", "--urls-file", "run.txt", "-j", str(J), "--timeout-ms", str(LIMIT * 1000), "--json"], capture_output=True, text=True, timeout=600)
-    L = [json.loads(x) for x in p.stdout.splitlines() if x.startswith("{")]
+    L = parse(p.stdout)
     NOTE.setdefault("blood_exit", []).append(p.returncode); NOTE["blood_lines"] = len(L); NOTE["blood_stderr"] = p.stderr[-1500:]
     NOTE["blood_shape"] = [{k: (type(v).__name__, str(v)[:80]) for k, v in x.items()} for x in L[:2]] + [str(x)[:400] for x in L if "error" in str(x)[:300]][:3]
     out = {}
     for n, x in enumerate(L):
         d = x.get("result") if isinstance(x.get("result"), dict) else x
-        t = next((d[k] for k in ("content", "text", "data", "output") if isinstance(d.get(k), str)), "")
+        t = next((d[k] for k in ("content", "text", "data", "output") if isinstance(d.get(k), str)), None)
+        if t is None: t = max((v for k, v in d.items() if isinstance(v, str) and k not in ("url", "final_url", "error", "message")), key=len, default="")
         u = x.get("url") or x.get("input") or ""
         u = u if u in S else S[n] if len(L) == len(S) else u
         out[u] = dict(status=d.get("status") or d.get("status_code") or d.get("http_status") or None, text=t, err=str(x.get("error") or "")[:120])
