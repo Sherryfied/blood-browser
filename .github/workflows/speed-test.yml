@@ -1,0 +1,38 @@
+name: speed test
+on:
+  push:
+    branches: [speed-test, peed-test]
+    paths: ['speed-test/*', .github/workflows/speed-test.yml]
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install -g @context-dot-dev/blood-browser@0.1.14 && pip install playwright==1.55.0
+      - run: python -X utf8 bench.py
+        working-directory: speed-test
+        env: {BLOOD_BROWSER_NO_UPDATE_NOTIFIER: "1", PYTHONUTF8: "1"}
+      - uses: actions/upload-artifact@v4
+        with: {name: result, path: speed-test/result.json}
+  save:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: result, path: out}
+      - run: |
+          python3 -c "import json; json.load(open('out/result.json'))"
+          mkdir -p speed-test-result && cp out/result.json speed-test-result/result.json
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add speed-test-result/result.json && git commit -m "Test result" && git push
